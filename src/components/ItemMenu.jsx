@@ -23,6 +23,8 @@ export const ItemMenu = ({name, price, image, updateOrder}) => {
         </span>        
       </div>
       <div className={styles.containerbottom}>
+
+        
         <button className={styleButton.botonConTexto} onClick={()=> updateOrder(name, price)}>
           <img src={buttonAdd} alt="Icono añadir" className={styleButton.iconosmall} />
           <span>Añadir</span>

@@ -1,6 +1,6 @@
 .container{
   background-color: white;
-  width: 300px;
+  width: 350px;
   height: auto;
   border-radius: 15px;
   box-shadow: 10px 20px 10px rgba(14, 14, 164, 0.4);
@@ -13,9 +13,9 @@
   align-items: left;
   border: black 1px solid;
   justify-content: space-between; /* separa arriba y abajo */
-  font-family: cursive;
+  /* font-family: cursive; */
+  font-family: 'Segoe UI', sans-serif;
   font-size: small;
-
 }
 
 .containergral{
@@ -47,4 +47,80 @@ justify-content: space-between; /* separa izquierda y derecha */
 
 .itemprice{
   align-self: flex-end; /* lo alinea a la derecha */
+} 
+
+
+
+.title {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #333;
 }
+
+.actions {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.actions select {
+  padding: 0.4rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.actions button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  background-color: #c0392b;
+}
+.estado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.estadoIcon {
+  font-size: 1.4rem;
+}
+
+.estadoSelect {
+  padding: 0.4rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background-color: #f0f0f0;
+  font-weight: bold;
+  color: #333;
+}
+.deleteBtn {
+  margin-top: 0.75rem;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.deleteBtn:hover:enabled {
+  background-color: #c0392b;
+}
+
+.deleteBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
